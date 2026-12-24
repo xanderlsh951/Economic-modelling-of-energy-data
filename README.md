@@ -6,7 +6,15 @@ With a background in electronics engineering, I developed these projects to stre
 
 The work follows a structured learning programme, progressing from Excel fundamentals to discounted cash-flow modeling, investment evaluation, scenario analysis, and financial model auditing.
 
-Tools: Microsoft Excel, financial modeling, discounted cash-flow analysis, sensitivity analysis.
+
+
+Tools: Microsoft Excel/Google Sheets, financial modeling, discounted cash-flow analysis, sensitivity analysis.
+<img width="797" height="359" alt="image" src="https://github.com/user-attachments/assets/fb11607d-1364-45e9-87a6-57f86879936a" />
+<img width="602" height="252" alt="image" src="https://github.com/user-attachments/assets/87edf1f2-3519-433d-a89d-271a4cc0c378" />
+<img width="857" height="295" alt="image" src="https://github.com/user-attachments/assets/2a2209a7-24ee-4d03-9eb8-12b67b92e93b" />
+<img width="902" height="254" alt="image" src="https://github.com/user-attachments/assets/58d99586-758a-4ab8-ac9c-2450fd5e6b08" />
+
+
 
 Project 1 — Excel Financial Modeling Fundamentals
 
@@ -37,6 +45,8 @@ Project objective
 Evaluate a hypothetical RM350,000 solar PV equipment modernization investment over five years.
 
 The model forecasts incremental savings, operating expenses, replacement CAPEX, salvage value, and annual free cash flows.
+
+
 
 Methodology
 
@@ -90,6 +100,8 @@ However, downside sensitivity analysis indicates that moderate reductions in pro
 
 The model therefore supports further technical and financial due diligence before investment approval.
 
+
+
 Key Learning Outcomes
 
 Investment profitability is not the same as economic value creation. Positive undiscounted cash flows do not automatically imply positive NPV.
@@ -102,6 +114,8 @@ Sensitivity analysis is essential. Investment decisions should account for uncer
 
 Financial modeling connects engineering and business. Operational assumptions such as asset performance, equipment replacement, and maintenance costs directly influence investment returns.
 
+
+
 Limitations
 
 All financial inputs and project assumptions are hypothetical and intended for educational purposes.
@@ -109,6 +123,8 @@ All financial inputs and project assumptions are hypothetical and intended for e
 The models do not represent actual Malaysian solar project quotations, investment recommendations, or independently validated feasibility studies.
 
 The five-year appraisal simplifies taxes, financing, and project operating conditions.
+
+
 
 Further Development
 
@@ -128,8 +144,10 @@ Debt financing and equity returns.
 
 Investment dashboards and expanded scenario analysis.
 
+
+
 Author
 
-Independent financial modeling and renewable energy economics learning project.
+Independent financial modeling and renewable energy economics learning project by Lee Sze Han
 
 Focus areas: Financial Analysis | Renewable Energy | Investment Appraisal | Excel Modeling | Engineering Economics
